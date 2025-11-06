@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%=shopName%></title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+
+  <body>
+    <h1>Welcome to <%=shopName%></h1>
+    <p>This is the search page</p>
+
+    <form action="/search_result" method="GET">
+      Name: <input id="search_box" type="text" name="search_text" /> Category:
+      <input id="search_box" type="text" name="category" />
+      <input type="submit" value="OK" />
+    </form>
+  </body>
+</html>

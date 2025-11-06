@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+    <title><%=shopName%></title>
+    <link rel="stylesheet" href="/style.css">
+
+    <body>
+        <h1><%shopName%> Customer Survey</h1>
+        <p>Share some details here for our customer survey</p>
+    </body>
+
+    <form action="/survey_submitted" method="POST">
+        <p>First name: <input type="text" name="first"></p>
+        <p>Surname: <input type="text" name="last"></p>
+        <p>Email: <input type="email" name="email"></p>
+        <p>How old are you? <input type="text" name="age"></p>
+  
+        <p>Which of the following drinks categories do you consume?</p>
+        <% for (let i = 0; i < productCategories.length; i++) { %>
+          <label>
+            <input type="radio" name="category" value="<%= productCategories[i] %>">
+            <%= productCategories[i] %>
+          </label><br>
+        <% } %>
+  
+        <p>
+          <label>
+            <input type="checkbox" name="student"> Are you a student?
+          </label>
+        </p>
+  
+        <input type="submit" value="OK">
+      </form>
+</html>

@@ -1,0 +1,54 @@
+/* Simple background */
+body {
+    font-family: Arial, sans-serif;
+    background: #7aacb7;
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    margin-bottom: 30px;
+}
+
+h1,
+h2 {
+    color: #ffffff;
+    text-align: center;
+}
+
+ul {
+    list-style-type: none;
+}
+
+/* Shop list */
+li {
+    font-size: 20px;
+    background: #435f66;
+    border: 1px solid #ddd;
+    margin: 5px auto;
+    padding: 10px;
+    width: 20%;
+    border-radius: 8px;
+}
+
+.shop-list {
+    list-style-type: none;
+    width: 40%;
+}
+
+/* Button */
+button {
+    background-color: #ffcd38;
+    color: #333;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffd95c;
+}

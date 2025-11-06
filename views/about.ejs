@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+    <title><%=shopName%></title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <h1>About The <%=shopName%> Shop</h1>
+    <p>We sell all sorts of drinks in multiple shop locations across London.</p>
+    <h2>Our Shops & Managers</h2>
+    <ul>
+      <% for (let i = 0; i < shops.length; i++) { %>
+        <li  class="shop-list">
+          <h3><%= shops[i].location %></h3>
+          <p><strong>Manager:</strong> <%= shops[i].manager %></p>
+          <p><strong>Address:</strong> <%= shops[i].address %></p>
+        </li>
+      <% } %>
+    </ul>  
+  </body>
+</html>
